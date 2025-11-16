@@ -8,11 +8,8 @@ public final class Main {
 		Calculator calculator = new Calculator();
 		Scanner scanner = new Scanner(System.in);
 
-		try {
-			CalculatorConsole console = new CalculatorConsole(calculator, scanner);
-			console.run();
-		} finally {
-			scanner.close();
-		}
+		CalculatorConsole console = new CalculatorConsole(calculator, scanner);
+		console.run();
+		scanner.close();
 	}
 }

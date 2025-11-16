@@ -1,3 +1,5 @@
+package operation;
+
 /**
  * Represents the result of a calculation operation.
  * Immutable by design.
@@ -22,17 +24,17 @@ public final class CalculationResult {
 	}
 
 	public double getValue() {
-		if (!isValid) {
+		if (!this.isValid()) {
 			throw new IllegalStateException("Cannot get value from failed calculation");
 		}
 		return value;
 	}
 
 	public boolean isValid() {
-		return isValid;
+		return this.isValid;
 	}
 
 	public String getErrorMessage() {
-		return errorMessage;
+		return this.errorMessage;
 	}
 }
